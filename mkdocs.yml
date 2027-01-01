@@ -1,0 +1,7 @@
+site_name: Glücksrad Online Anleitung
+site_description: Anleitung und Hintergrund zum kostenlosen Glücksrad Online aus Berlin, für Unterricht, Teams und Familien.
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Anleitung: index.md
